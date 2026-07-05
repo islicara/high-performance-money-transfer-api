@@ -75,7 +75,7 @@ This project was built test-first:
 # Run all tests (unit + concurrency stress test)
 ./gradlew test
 
-# Start the server on localhost:8080
+# Start the server on localhost:8081
 ./gradlew run
 ```
 
@@ -94,14 +94,14 @@ This project was built test-first:
 
 ```bash
 # Create two accounts
-curl -X POST localhost:8080/api/accounts \
+curl -X POST localhost:8081/api/accounts \
   -d '{"ownerName":"Alice","initialBalance":100.00}'
 
-curl -X POST localhost:8080/api/accounts \
+curl -X POST localhost:8081/api/accounts \
   -d '{"ownerName":"Bob","initialBalance":50.00}'
 
 # Transfer between them
-curl -X POST localhost:8080/api/transfer \
+curl -X POST localhost:8081/api/transfer \
   -d '{"from":"<account-A-id>","to":"<account-B-id>","amount":30.00}'
 ```
 
